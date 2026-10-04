@@ -53,7 +53,7 @@ The modified difficulty, audio and referenced media are then packaged into a new
 
 ## Credits
 
-osu!trainer+ is based on [osu-crosscreenify](https://github.com/Seily/osu-crosscreenify) by **Seily**.
+osu!trainer+ is based on [osu-crosscreenify](https://github.com/SeilyCODE/osu-crosscreenify) by **Seily**.
 
 Additional training features are inspired by [osu-trainer](https://github.com/FunOrange/osu-trainer) by **FunOrange**.
 
